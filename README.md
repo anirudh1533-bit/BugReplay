@@ -8,6 +8,14 @@ BugReplay records a browser session, turns it into a deterministic bug report, a
 
 Everything runs on your machine. No paid APIs, accounts or cloud services are involved.
 
+## Dashboard Preview
+
+![BugReplay dashboard showing a recorded session's generated bug report](apps/web/public/dashboard.png)
+
+## Demo
+
+![BugReplay workflow: start recording, capture interactions, stop, then review the timeline, bug report and replay in the dashboard](docs/demo.gif)
+
 ## Prerequisites
 
 - **Node.js 22.13 or newer** (the server uses the built-in `node:sqlite` module). Tested with Node 24.22.1 and npm 11.19.1.
