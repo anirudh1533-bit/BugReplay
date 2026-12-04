@@ -1,0 +1,37 @@
+{
+  "sessionId": "22222222-2222-4222-8222-222222222222",
+  "title": "Recorded session: BugReplay Fixture — Second Page",
+  "severity": "low",
+  "summary": "Recorded 6 events over 2.4 seconds on http://127.0.0.1:8787/fixtures/second.html. No console errors, page errors, or failed requests were captured.",
+  "environment": {
+    "Application": "BugReplay Fixture — Second Page",
+    "URL": "http://127.0.0.1:8787/fixtures/second.html",
+    "Viewport": "1100×800",
+    "Recorded at": "2025-12-29T09:21:40.000Z",
+    "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "Session ID": "22222222-2222-4222-8222-222222222222"
+  },
+  "stepsToReproduce": [
+    "Open http://127.0.0.1:8787/fixtures/second.html",
+    "Click [data-testid=\"confirm\"] (Confirm order)",
+    "Scroll to x=0, y=240"
+  ],
+  "observedErrors": [],
+  "expected": "Unknown — the recording does not establish the expected behavior.",
+  "actual": "The captured timeline shows no console errors, page errors, or failed requests.",
+  "rootCause": "Not applicable — no error was recorded in this session.",
+  "relevantScreenshots": [
+    {
+      "seq": 1,
+      "reason": "session-start",
+      "url": "/api/sessions/22222222-2222-4222-8222-222222222222/screenshots/shot-start"
+    },
+    {
+      "seq": 5,
+      "reason": "click",
+      "url": "/api/sessions/22222222-2222-4222-8222-222222222222/screenshots/shot-end"
+    }
+  ],
+  "eventCount": 6,
+  "source": "rules"
+}

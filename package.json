@@ -1,0 +1,25 @@
+{
+  "name": "bugreplay",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm run dev -w @bugreplay/server",
+    "dev:web": "npm run dev -w @bugreplay/web",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "extension:build": "npm run build -w @bugreplay/extension",
+    "verify:p1": "node scripts/verify-p1.mjs",
+    "verify:p1.1": "node scripts/verify-p1-1.mjs",
+    "verify:p2": "node scripts/verify-p2.mjs",
+    "verify:p4": "node scripts/verify-p4.mjs",
+    "test": "npm run test -w @bugreplay/server"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  }
+}

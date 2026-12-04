@@ -1,0 +1,178 @@
+{
+  "session": {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+    "title": "BugReplay Fixture — Buggy Checkout",
+    "startedAt": 1767000000000,
+    "endedAt": 1767000003500,
+    "viewport": { "width": 1100, "height": 800 },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "state": "stopped"
+  },
+  "events": [
+    {
+      "id": "evt-0",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 0,
+      "ts": 1767000000000,
+      "type": "screenshot",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "screenshotId": "shot-start", "reason": "session-start" }
+    },
+    {
+      "id": "evt-1",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 1,
+      "ts": 1767000001100,
+      "type": "input",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": {
+        "selector": "[data-testid=\"email-input\"]",
+        "tag": "input",
+        "testId": "email-input",
+        "value": "demo@example.com",
+        "masked": false,
+        "committed": true
+      }
+    },
+    {
+      "id": "evt-2",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 2,
+      "ts": 1767000001300,
+      "type": "input",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": {
+        "selector": "[data-testid=\"password-input\"]",
+        "tag": "input",
+        "testId": "password-input",
+        "value": "••••••",
+        "masked": true,
+        "committed": true
+      }
+    },
+    {
+      "id": "evt-3",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 3,
+      "ts": 1767000001500,
+      "type": "keypress",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "key": "g", "target": "[data-testid=\"notes-input\"]", "masked": false }
+    },
+    {
+      "id": "evt-4",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 4,
+      "ts": 1767000001600,
+      "type": "keypress",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "key": "i", "target": "[data-testid=\"notes-input\"]", "masked": false }
+    },
+    {
+      "id": "evt-5",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 5,
+      "ts": 1767000001700,
+      "type": "keypress",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "key": "f", "target": "[data-testid=\"notes-input\"]", "masked": false }
+    },
+    {
+      "id": "evt-6",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 6,
+      "ts": 1767000001800,
+      "type": "keypress",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "key": "t", "target": "[data-testid=\"notes-input\"]", "masked": false }
+    },
+    {
+      "id": "evt-7",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 7,
+      "ts": 1767000002000,
+      "type": "input",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": {
+        "selector": "[data-testid=\"notes-input\"]",
+        "tag": "input",
+        "testId": "notes-input",
+        "value": "gift",
+        "masked": false,
+        "committed": true
+      }
+    },
+    {
+      "id": "evt-8",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 8,
+      "ts": 1767000002400,
+      "type": "click",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": {
+        "selector": "[data-testid=\"submit-order\"]",
+        "tag": "button",
+        "testId": "submit-order",
+        "text": "Place order",
+        "x": 281,
+        "y": 411
+      }
+    },
+    {
+      "id": "evt-9",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 9,
+      "ts": 1767000002500,
+      "type": "request-failed",
+      "url": "http://127.0.0.1:9/analytics",
+      "data": { "method": "POST", "error": "net::ERR_UNSAFE_PORT", "resourceType": "xmlhttprequest" }
+    },
+    {
+      "id": "evt-10",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 10,
+      "ts": 1767000002700,
+      "type": "console-error",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "message": "Checkout request failed with status 404" }
+    },
+    {
+      "id": "evt-11",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 11,
+      "ts": 1767000003200,
+      "type": "page-error",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": {
+        "message": "Uncaught Error: Checkout total mismatch: expected 42, got 0",
+        "source": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+        "line": 73,
+        "column": 17
+      }
+    },
+    {
+      "id": "evt-12",
+      "sessionId": "11111111-1111-4111-8111-111111111111",
+      "seq": 12,
+      "ts": 1767000003400,
+      "type": "screenshot",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "data": { "screenshotId": "shot-click", "reason": "click" }
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "shot-start",
+      "mime": "image/png",
+      "bytes": 13399,
+      "url": "/api/sessions/11111111-1111-4111-8111-111111111111/screenshots/shot-start"
+    },
+    {
+      "id": "shot-click",
+      "mime": "image/png",
+      "bytes": 14023,
+      "url": "/api/sessions/11111111-1111-4111-8111-111111111111/screenshots/shot-click"
+    }
+  ]
+}

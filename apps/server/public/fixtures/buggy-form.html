@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BugReplay Fixture — Buggy Checkout</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 640px; padding: 32px; }
+      label { display: block; margin-top: 16px; font-weight: 600; }
+      input { width: 100%; padding: 8px; margin-top: 4px; }
+      button { margin-top: 20px; padding: 10px 16px; }
+      .note { color: #555; }
+    </style>
+  </head>
+  <body>
+    <h1>Buggy Checkout</h1>
+    <p class="note">This page intentionally misbehaves so BugReplay has something to record.</p>
+
+    <form id="checkout">
+      <label for="email">Email</label>
+      <input id="email" data-testid="email-input" type="email" name="email" autocomplete="off" />
+
+      <label for="password">Password</label>
+      <input id="password" data-testid="password-input" type="password" name="password" />
+
+      <label for="notes">Order notes</label>
+      <input id="notes" data-testid="notes-input" type="text" name="notes" />
+
+      <button type="submit" data-testid="submit-order">Place order</button>
+    </form>
+
+    <p id="result" data-testid="result" role="status"></p>
+
+    <hr />
+
+    <p><a href="/fixtures/second.html" data-testid="next-page">Go to the second page</a></p>
+
+    <div>
+      <h2>Terms</h2>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p>Filler content for scrolling. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+
+    <script>
+      const form = document.getElementById("checkout");
+      const result = document.getElementById("result");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        // Analytics beacon pointed at a closed port: fails at the network layer.
+        fetch("http://127.0.0.1:9/analytics", { method: "POST" }).catch(() => {});
+
+        // Server has no /api/checkout route yet: logs a console error.
+        fetch("/api/checkout", { method: "POST" })
+          .then((res) => {
+            console.error("Checkout request failed with status", res.status);
+          })
+          .catch((err) => console.error("Checkout request threw", err));
+
+        result.textContent = "Order placed!";
+
+        // Uncaught error, the "bug" this session exists to reproduce.
+        setTimeout(() => {
+          throw new Error("Checkout total mismatch: expected 42, got 0");
+        }, 50);
+      });
+    </script>
+  </body>
+</html>

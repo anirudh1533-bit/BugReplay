@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+.env.*
+!.env.example
+.DS_Store
+*.log
+test-results/
+playwright-report/
+coverage/
+*.zip

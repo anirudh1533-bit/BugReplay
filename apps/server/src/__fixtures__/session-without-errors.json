@@ -1,0 +1,89 @@
+{
+  "session": {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "url": "http://127.0.0.1:8787/fixtures/second.html",
+    "title": "BugReplay Fixture — Second Page",
+    "startedAt": 1767000100000,
+    "endedAt": 1767000102400,
+    "viewport": { "width": 1100, "height": 800 },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "state": "stopped"
+  },
+  "events": [
+    {
+      "id": "evt-0",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 0,
+      "ts": 1767000100000,
+      "type": "navigation",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": { "transitionType": "link", "transitionQualifiers": [] }
+    },
+    {
+      "id": "evt-1",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 1,
+      "ts": 1767000100500,
+      "type": "screenshot",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": { "screenshotId": "shot-start", "reason": "session-start" }
+    },
+    {
+      "id": "evt-2",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 2,
+      "ts": 1767000101200,
+      "type": "click",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": {
+        "selector": "[data-testid=\"confirm\"]",
+        "tag": "button",
+        "testId": "confirm",
+        "text": "Confirm order",
+        "x": 286,
+        "y": 176
+      }
+    },
+    {
+      "id": "evt-3",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 3,
+      "ts": 1767000101800,
+      "type": "scroll",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": { "x": 0, "y": 120 }
+    },
+    {
+      "id": "evt-4",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 4,
+      "ts": 1767000102200,
+      "type": "scroll",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": { "x": 0, "y": 240 }
+    },
+    {
+      "id": "evt-5",
+      "sessionId": "22222222-2222-4222-8222-222222222222",
+      "seq": 5,
+      "ts": 1767000102400,
+      "type": "screenshot",
+      "url": "http://127.0.0.1:8787/fixtures/second.html",
+      "data": { "screenshotId": "shot-end", "reason": "click" }
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "shot-start",
+      "mime": "image/png",
+      "bytes": 14877,
+      "url": "/api/sessions/22222222-2222-4222-8222-222222222222/screenshots/shot-start"
+    },
+    {
+      "id": "shot-end",
+      "mime": "image/png",
+      "bytes": 6527,
+      "url": "/api/sessions/22222222-2222-4222-8222-222222222222/screenshots/shot-end"
+    }
+  ]
+}

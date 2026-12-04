@@ -1,0 +1,63 @@
+{
+  "sessionId": "11111111-1111-4111-8111-111111111111",
+  "title": "Error: Checkout total mismatch: expected 42, got 0 on /fixtures/buggy-form.html",
+  "severity": "high",
+  "summary": "Recorded 13 events over 3.5 seconds on http://127.0.0.1:8787/fixtures/buggy-form.html. 3 error events captured: 1 page error, 1 console error, 1 failed request.",
+  "environment": {
+    "Application": "BugReplay Fixture — Buggy Checkout",
+    "URL": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+    "Viewport": "1100×800",
+    "Recorded at": "2025-12-29T09:20:00.000Z",
+    "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "Session ID": "11111111-1111-4111-8111-111111111111"
+  },
+  "stepsToReproduce": [
+    "Enter \"demo@example.com\" in [data-testid=\"email-input\"]",
+    "Enter \"••••••\" in [data-testid=\"password-input\"]",
+    "Type \"gift\" in [data-testid=\"notes-input\"]",
+    "Click [data-testid=\"submit-order\"] (Place order)"
+  ],
+  "observedErrors": [
+    {
+      "seq": 9,
+      "type": "request-failed",
+      "atSeconds": "2.50",
+      "message": "POST http://127.0.0.1:9/analytics failed (net::ERR_UNSAFE_PORT)",
+      "url": "http://127.0.0.1:9/analytics",
+      "source": null
+    },
+    {
+      "seq": 10,
+      "type": "console-error",
+      "atSeconds": "2.70",
+      "message": "Checkout request failed with status 404",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "source": null
+    },
+    {
+      "seq": 11,
+      "type": "page-error",
+      "atSeconds": "3.20",
+      "message": "Uncaught Error: Checkout total mismatch: expected 42, got 0",
+      "url": "http://127.0.0.1:8787/fixtures/buggy-form.html",
+      "source": "http://127.0.0.1:8787/fixtures/buggy-form.html:73:17"
+    }
+  ],
+  "expected": "Unknown — the recording does not establish the expected behavior.",
+  "actual": "After clicking [data-testid=\"submit-order\"], an uncaught page error was recorded: \"Uncaught Error: Checkout total mismatch: expected 42, got 0\". 2 further error events were also captured in this session.",
+  "rootCause": "Not determined — the recording shows observed symptoms, but no captured evidence establishes a cause.",
+  "relevantScreenshots": [
+    {
+      "seq": 0,
+      "reason": "session-start",
+      "url": "/api/sessions/11111111-1111-4111-8111-111111111111/screenshots/shot-start"
+    },
+    {
+      "seq": 12,
+      "reason": "click",
+      "url": "/api/sessions/11111111-1111-4111-8111-111111111111/screenshots/shot-click"
+    }
+  ],
+  "eventCount": 13,
+  "source": "rules"
+}

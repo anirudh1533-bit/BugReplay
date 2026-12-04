@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "BugReplay Recorder",
+  "version": "0.1.1",
+  "description": "Record browser actions to reproduce and replay bugs.",
+  "action": {
+    "default_title": "BugReplay: start or stop recording"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["scripting", "webNavigation", "webRequest"],
+  "host_permissions": ["<all_urls>"]
+}
